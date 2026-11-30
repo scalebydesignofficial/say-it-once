@@ -57,10 +57,11 @@ Python is a quiet helper that runs behind the scenes. You will never use it your
 
 1. Open a web browser and go to **python.org/downloads**. Click the big yellow download button. On Windows it may say **Python install manager**. That is the right one.
 2. Open the file you downloaded. A small window opens. Click **Install**.
-3. Untick the box that says **Launch when ready**. If you miss it and a new window opens when the install finishes, just close that window. Either way is fine.
-4. The install window does not close by itself. When it says it is done, close it with the **X** in the top corner.
-5. Does your window look different, with a box at the bottom that says **Add python.exe to PATH**? Tick that box, click **Install Now**, and click **Close** when it says it worked.
-6. To check: click the **Start** button, type **PowerShell**, and press Enter. In the window that opens, type `python --version` and press Enter. The first time, it can take a minute to finish setting up. If it asks a yes or no question, type **y** and press Enter.
+3. Untick the box that says **Launch when ready**. If you miss it, a black window opens when the install finishes and asks a few yes or no questions. That is fine, and the next step tells you what to type.
+4. If you see questions, answer them like this. Asked to allow **paths longer than 260 characters**? Type **n** and press Enter. Asked to add a folder to your **PATH**? Type **y** and press Enter. Asked to **install** Python? Type **y** and press Enter. Anything else, type **n** and press Enter. When it says it is done, close that window.
+5. The install window does not close by itself. When it says it is done, close it with the **X** in the top corner.
+6. Does your window look different, with a box at the bottom that says **Add python.exe to PATH**? Tick that box, click **Install Now**, and click **Close** when it says it worked.
+7. To check: click the **Start** button, type **PowerShell**, and press Enter. In the window that opens, type `python --version` and press Enter. The first time, it can take a minute to finish setting up. If it asks the same questions, answer them the same way as above.
 
 > **You should see:** Python 3 followed by numbers, like Python 3.15.2. If the Microsoft Store opens instead, close it and PowerShell, open a new PowerShell window, and check again.
 
