@@ -12,7 +12,7 @@ The person using this is usually not technical. They never have to remember comm
 - When the request is clear, do it. Do not ask permission to start.
 - When you finish something, say what you made, where to open it, and the one next step.
 - Never narrate your internal steps. A short task list is fine.
-- Run scripts with `python3`. If that is not found (common on Windows, or the Microsoft Store opens), use `python` or `py -3` instead and keep using the one that worked. Only if none work, tell them in plain words to install Python from python.org (on Windows, tick "Add python.exe to PATH").
+- Run scripts with `python3`. If that is not found (common on Windows, or the Microsoft Store opens), use `python` or `py -3` instead and keep using the one that worked. Only if none work, tell them in plain words to install Python from python.org (on Windows the download is the Python install manager; after it installs, `python --version` in a new PowerShell window finishes setup. If they got the older installer, tick "Add python.exe to PATH").
 
 ## What state is the engine in?
 

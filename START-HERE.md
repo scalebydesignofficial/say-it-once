@@ -1,4 +1,4 @@
-# Say It Once
+# Say It Once Studio
 
 *Easier to read: double-click `START-HERE.html` in this folder to open this guide as a page in your browser.*
 
@@ -18,13 +18,13 @@ Nothing here is hard. These are just the few words this guide uses.
 
 ### What you need before you begin
 
-- A **Mac or Windows** laptop or desktop. Chromebooks, tablets and phones can not run Say It Once yet. If you only have a Chromebook, a borrowed Mac or Windows computer will do.
+- A **Mac or Windows** laptop or desktop. Chromebooks, tablets and phones can not run Say It Once Studio yet. If you only have a Chromebook, a borrowed Mac or Windows computer will do.
 - The internet.
 - A **paid Claude plan**. Claude is the helper that does the work. This is the only thing that costs money.
 - The **say-it-once.zip** file you were given.
 - About 30 minutes, one time. After that, it is a few minutes each time you use it.
 
-> **Stuck? You did not do it wrong.** Take a screenshot of what you see and give it to Claude, and it will help you set it up. Just drop the picture into the chat and say what you were trying to do. (Claude is step 3 in Part 1. Until it is installed, send your screenshot to whoever gave you Say It Once.)
+> **Stuck? You did not do it wrong.** Take a screenshot of what you see and give it to Claude. Claude is excellent at troubleshooting and will walk you through the fix. Just drop the picture into the chat and say what you were trying to do. (Claude is step 3 in Part 1. Until the app is installed, go to **claude.ai** in your web browser, sign in, and drop your screenshot in there.) To take a screenshot: on a Mac, press **Command + Shift + 4** and drag over the part you want. The picture lands on your Desktop, so drag it into the Claude chat. On Windows, press **Windows key + Shift + S** and drag over the part you want. Then click in the Claude chat box and press **Ctrl + V** to paste it.
 
 ## Part 1, about 15 minutes: Install three free helpers
 
@@ -32,7 +32,7 @@ Chrome, Python and Claude. Do them in this order. A fourth, ffmpeg, is optional.
 
 ### 1. Google Chrome
 
-Chrome is a web browser. Say It Once uses it quietly in the background to make your pictures and videos. If you already have Chrome (or Edge or Brave), skip to Python.
+Chrome is a web browser. Say It Once Studio uses it quietly in the background to make your pictures and videos. If you already have Chrome (or Edge or Brave), skip to Python.
 
 1. Open any web browser. Click the long bar at the very top and type **google.com/chrome**. Press Enter.
 2. Click the big blue **Download Chrome** button.
@@ -55,13 +55,14 @@ Python is a quiet helper that runs behind the scenes. You will never use it your
 
 ##### Windows
 
-1. Open a web browser and go to **python.org/downloads**. Click the big yellow **Download Python** button.
-2. Open the file you downloaded.
-3. A window opens. **Before you do anything else**, look at the bottom and tick the box that says **Add python.exe to PATH**. This is the one step people miss.
-4. Click **Install Now**. Wait until it says it worked, then click **Close**.
-5. To check: click the **Start** button, type **PowerShell**, and press Enter. In the window that opens, type `python --version` and press Enter.
+1. Open a web browser and go to **python.org/downloads**. Click the big yellow download button. On Windows it may say **Python install manager**. That is the right one.
+2. Open the file you downloaded. A small window opens. Click **Install**.
+3. Untick the box that says **Launch when ready**. If you miss it and a new window opens when the install finishes, just close that window. Either way is fine.
+4. The install window does not close by itself. When it says it is done, close it with the **X** in the top corner.
+5. Does your window look different, with a box at the bottom that says **Add python.exe to PATH**? Tick that box, click **Install Now**, and click **Close** when it says it worked.
+6. To check: click the **Start** button, type **PowerShell**, and press Enter. In the window that opens, type `python --version` and press Enter. The first time, it can take a minute to finish setting up. If it asks a yes or no question, type **y** and press Enter.
 
-> **You should see:** Python 3 followed by numbers, like Python 3.12.1.
+> **You should see:** Python 3 followed by numbers, like Python 3.15.2. If the Microsoft Store opens instead, close it and PowerShell, open a new PowerShell window, and check again.
 
 ### 3. Claude
 
@@ -82,7 +83,7 @@ This one is a little more technical. Only use it if the Claude app has no Code t
 
 1. Go to **claude.com/claude-code** and follow the install steps for your computer.
 2. Windows may ask for a free tool called Git for Windows. That page tells you how to get it.
-3. If you get stuck, send a screenshot to whoever gave you Say It Once.
+3. If you get stuck, take a screenshot and drop it into Claude at **claude.ai** in your web browser. Tell it what you were trying to do and it will walk you through it.
 
 ### 4. ffmpeg (optional, for animated videos)
 
@@ -96,9 +97,9 @@ This one is a little more technical. Only use it if the Claude app has no Code t
 
 `winget install Gyan.FFmpeg`
 
-## Part 2, about 5 minutes: Put Say It Once in the right place
+## Part 2, about 5 minutes: Put Say It Once Studio in the right place
 
-Say It Once is a folder. It needs to live in your home folder, the one with your own name on it.
+Say It Once Studio is a folder. It needs to live in your home folder, the one with your own name on it.
 
 > **Why not Downloads, Desktop or Documents?** Those folders can be protected or copied to the cloud, which causes confusing errors. Your home folder is safe.
 
@@ -129,7 +130,7 @@ Say It Once is a folder. It needs to live in your home folder, the one with your
 1. **Right-click** the file (press the right button on your mouse, or tap with two fingers).
 2. Click **Extract All**, then click **Extract**.
 
-> **You should see:** A new window opens showing the unzipped folder. Close it. Do not run Say It Once from inside the zip.
+> **You should see:** A new window opens showing the unzipped folder. Close it. Do not run Say It Once Studio from inside the zip.
 
 ### 3. Move the folder to your home folder
 
@@ -142,20 +143,21 @@ Say It Once is a folder. It needs to live in your home folder, the one with your
 ##### Windows
 
 1. Keep your Downloads window open. Press the **Windows key + E** to open a second File Explorer window.
-2. Click the long bar at the top of the new window, type **%userprofile%** and press Enter. This opens your home folder. It is also called `C:\Users\YourName`.
-3. Drag the **say-it-once** folder from the Downloads window into the home folder window. To drag, click it, hold the button down, move it, and let go.
+2. Click the long bar at the top of the new window, type **%userprofile%** and press Enter. This opens your home folder, the one with your name on it. It is also called `C:\Users\YourName`.
+3. If that does not work, press the **Windows key + R** instead. A small box opens. Type **%userprofile%** and press Enter. The same home folder opens.
+4. Drag the **say-it-once** folder from the Downloads window into the home folder window. To drag, click it, hold the button down, move it, and let go.
 
 > **You should see:** Your home folder now has a folder called say-it-once. Inside it are folders like brand, engine, inbox and outputs, and a file called START-HERE. If you only see one more folder also called say-it-once, that inner one is the one to move.
 
 ## Part 3, about 3 minutes: Open Claude inside that folder
 
-This tells Claude where Say It Once lives.
+This tells Claude where Say It Once Studio lives.
 
 ### If you use the Claude app
 
 1. Open the Claude app and click the **Code** tab at the top.
 2. Click the button that lets you choose a folder.
-3. Find your home folder, click **say-it-once**, and click the button to open or select it.
+3. Find your home folder, click **say-it-once**, and click the button to open or select it. On Windows, if you cannot find your home folder, type **%userprofile%** in the bar at the top of that window and press Enter.
 4. A box to type in appears near the bottom of the window. That is where you will talk to Claude.
 
 ### If you use Claude Code in Terminal or PowerShell
